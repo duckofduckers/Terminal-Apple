@@ -32,4 +32,4 @@ Note: To exit the frame enter `CTRL C`.
 
 ## Extra
 
-This script is coded without any standard library and is adapted to be versatile and uses a external Terminal frame to display the 3D visualization of the apple without messing up the main Terminal interface.
+This script is coded without any standard library and is adapted to be versatile and fast and simple to use and uses a external Terminal frame to display the 3D visualization of the apple without messing up the main Terminal interface.
