@@ -1,2 +1,2 @@
 # Terminal-Apple
-![Project Banner](banner.png)
+![Project Banner](apple.jpg)
