@@ -8,6 +8,8 @@ Terminal-Apple is a ASCII art C script coded from scratch that displays a spinni
 
 ## Usage
 
+Listen to these instructions to get started with using the software effectively if you do not understand the specific usage instructions of the project.
+
 - Download the file by using this command via your Terminal.
 
 ```sh
