@@ -14,7 +14,7 @@ Terminal-Apple is a ASCII art C script coded from scratch that displays a spinni
 curl -sLf https://raw.githubusercontent.com/duckofduckers/Terminal-Apple/refs/heads/main/apple.c -o apple.c
 ```
 
-- Compile the source code using your compiler of choice (GCC Example)
+- Compile the source code using your compiler of choice. (GCC Example)
 
 ```sh
 gcc -O3 -march=native -flto -funroll-loops -fno-plt -fomit-frame-pointer -o apple apple.c -lm
