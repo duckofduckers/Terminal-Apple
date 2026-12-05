@@ -1,2 +1,2 @@
 # Terminal-Apple
-ASCII Spinning Apple Art.
+![Project Banner](banner.png)
