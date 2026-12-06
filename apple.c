@@ -35,12 +35,12 @@ void _exit(int);
 int select(int,void*,void*,void*,void*);
 void(*signal(int,void(*)(int)))(int);
 #endif
-#define MAXW 240
-#define MAXH 80
+#define MAXW 512
+#define MAXH 160
 #define SPD 33
 #define MAXCAP (MAXW*MAXH)
 #define BUFSZ (MAXCAP*6+MAXH+32)
-#define POOL 262144
+#define POOL 1048576
 #define PI 3.14159265f
 #define TAU 6.28318530f
 struct{long long pool[POOL/8];usize top;}mem;
@@ -174,10 +174,11 @@ x=x*(1.5f-(x2*x*x));
 return x;
 }
 static inline void plot(float lx,float ly,float lz,float nx,float ny,float nz,int mat,float sA,float cA,float sT,float cT,float sc){
+float cy=ly+0.12f;
 float rx=lx*cA-lz*sA;
 float rz=lx*sA+lz*cA;
-float ry=ly*cT-rz*sT;
-float fz=ly*sT+rz*cT;
+float ry=cy*cT-rz*sT;
+float fz=cy*sT+rz*cT;
 float z=fz+4.2f;
 if(z<=0.5f)return;
 float ooz=1.0f/z;
@@ -329,4 +330,3 @@ if(in[i]==27)break;
 #endif
 }
 }
-
