@@ -28,7 +28,7 @@ gcc -O3 -march=native -flto -funroll-loops -fno-plt -fomit-frame-pointer -o appl
 ./apple
 ```
 
-Note: To exit the frame enter `CTRL C`.
+Note: To exit the frame enter `CTRL C` or use `ESC`.
 
 ## Extra
 
